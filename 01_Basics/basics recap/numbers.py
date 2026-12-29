@@ -1,0 +1,7 @@
+print(10)
+print(20)
+print(10+20)
+print("10+20")
+print(100-45)
+print(12*5)
+print("10/20")

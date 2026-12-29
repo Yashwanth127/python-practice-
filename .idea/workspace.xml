@@ -5,7 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="780a739f-3b56-4071-b236-8c61fe4c6df9" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/day3_number_programs/sum of digits.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/01_Basics/basics recap/hello world simple program.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/01_Basics/basics recap/numbers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/01_Basics/basics recap/program  to display.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -81,6 +83,7 @@
     "Python.Print N to 1.executor": "Run",
     "Python.Print Prime Numbers in a Range.executor": "Run",
     "Python.Print my name.executor": "Run",
+    "Python.Product of Digits.executor": "Run",
     "Python.Reverse a number.executor": "Run",
     "Python.Reverse a string.executor": "Run",
     "Python.Reviwe.executor": "Run",
@@ -100,10 +103,12 @@
     "Python.find factors.executor": "Run",
     "Python.for loop.executor": "Run",
     "Python.frequency.executor": "Run",
+    "Python.hello world simple program.executor": "Run",
     "Python.input_output.executor": "Run",
     "Python.largest of two numbers.executor": "Run",
     "Python.mobile_bill_splitter.executor": "Run",
     "Python.multiplication of number.executor": "Run",
+    "Python.numbers.executor": "Run",
     "Python.operators.executor": "Run",
     "Python.postive or negative.executor": "Run",
     "Python.prime numbers.executor": "Run",
@@ -111,12 +116,14 @@
     "Python.print 1 to N .executor": "Run",
     "Python.print even numbers from 1 to n.executor": "Run",
     "Python.print numbers from 1 to N.executor": "Run",
+    "Python.program  to display.executor": "Run",
     "Python.python_basics_revison.executor": "Run",
     "Python.reverse number.executor": "Run",
     "Python.simple calci.executor": "Run",
     "Python.student details.executor": "Run",
     "Python.student_grade_result.executor": "Run",
     "Python.subtract two numbers.executor": "Run",
+    "Python.sum of digits.executor": "Run",
     "Python.sum of n numbers.executor": "Run",
     "Python.type casting.executor": "Run",
     "Python.variables.executor": "Run",
